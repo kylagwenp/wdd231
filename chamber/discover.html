@@ -1,12 +1,12 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="author" content="Kyla Gwen Papa">
-    <meta name="description" content="Get to know Tanay, Rizal, and explore the chamber’s member directory.">
+    <meta name="description" content="Explore eight places to visit in Tanay, Rizal, from Sierra Madre trails and waterfalls to historic landmarks.">
     <meta property="og:title" content="Discover Tanay | Tanay Chamber of Commerce">
-    <meta property="og:description" content="Get to know Tanay, Rizal, and explore the chamber’s member directory.">
+    <meta property="og:description" content="Explore eight places to visit in Tanay, Rizal, from Sierra Madre trails and waterfalls to historic landmarks.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://kylagwenp.github.io/wdd231/chamber/discover.html">
     <meta property="og:image" content="https://kylagwenp.github.io/wdd231/chamber/images/tanay-social.jpg">
@@ -19,7 +19,9 @@
     <link rel="stylesheet" href="styles/normalize.css">
     <link rel="stylesheet" href="styles/small.css">
     <link rel="stylesheet" href="styles/larger.css">
+    <link rel="stylesheet" href="styles/discover.css">
     <script src="scripts/site.js" defer></script>
+    <script src="scripts/discover.js" type="module"></script>
 </head>
 <body>
     <a class="skip-link" href="#main">Skip to content</a>
@@ -41,9 +43,30 @@
         </div>
     </header>
     <main id="main" class="wrap">
-        <h1>Discover Tanay</h1>
-        <p>Tanay is a municipality in Rizal, Philippines. The area spans lakeside communities and the foothills of the Sierra Madre.</p>
-        <a class="button" href="directory.html">Browse local businesses</a>
+        <div class="discover-intro">
+            <div>
+                <p class="discover-location">Rizal, Philippines</p>
+                <h1>Discover Tanay</h1>
+                <p>From the shores of Laguna de Bay to the foothills of the Sierra Madre, explore Tanay’s waterfalls, trails, and historic landmarks.</p>
+            </div>
+            <p class="discover-census">
+                <strong>145,597</strong>
+                <a href="https://psa.gov.ph/classification/psgc/barangays/0405812000">Residents in the 2024 census</a>
+            </p>
+        </div>
+        <p class="visit-message" id="visit-message" role="status">Welcome! Let us know if you have any questions.</p>
+        <div class="discover-grid" id="places"></div>
+        <noscript><p>Enable JavaScript to view the places to visit in Tanay.</p></noscript>
+
+        <dialog class="place-dialog" id="place-details" aria-labelledby="place-title">
+            <h2 id="place-title">Place details</h2>
+            <p id="place-description"></p>
+            <a id="place-map">View on Google Maps</a>
+            <p class="photo-credit">Photo by <a id="place-credit"></a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · Cropped and resized</p>
+            <form method="dialog">
+                <button class="button" type="submit" autofocus>Close</button>
+            </form>
+        </dialog>
     </main>
     <footer class="site-footer">
         <div class="wrap footer-inner">
