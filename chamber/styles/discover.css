@@ -1,0 +1,99 @@
+.discover-intro {
+    display: grid;
+    gap: 1.5rem;
+    padding: clamp(1.25rem, 4vw, 2.5rem);
+    border-radius: .85rem;
+    background: linear-gradient(115deg, var(--navy), var(--blue));
+    color: var(--white);
+}
+.discover-intro h1, .discover-intro a { color: inherit; }
+.discover-intro h1 + p { max-width: 52ch; margin-top: .6rem; }
+.discover-location { margin-bottom: .4rem; font-weight: 700; }
+.discover-census {
+    align-self: center;
+    padding-inline-start: 1rem;
+    border-inline-start: 2px solid var(--light-blue);
+}
+.discover-census strong { display: block; font-size: 1.75rem; line-height: 1.15; }
+.discover-census a { font-size: .9rem; }
+.visit-message {
+    margin-block: 1rem;
+    padding: .65rem .9rem;
+    border-radius: .4rem;
+    background: var(--light-blue);
+    color: var(--navy);
+}
+
+.discover-grid { display: grid; gap: 1rem; }
+.place-card {
+    display: grid;
+    grid-template-areas: "title" "photo" "summary" "location" "action";
+    grid-template-columns: minmax(0, 1fr);
+    gap: .6rem 1rem;
+    align-content: start;
+    padding: 1rem;
+    border: 1px solid var(--border);
+    border-radius: .7rem;
+    background: var(--white);
+}
+.place-card h2 { grid-area: title; }
+.place-card figure {
+    grid-area: photo;
+    align-self: start;
+    overflow: hidden;
+    margin: 0;
+    border-radius: .45rem;
+    background: var(--light-blue);
+}
+.place-card img { width: 100%; }
+.place-card p { grid-area: summary; }
+.place-card address {
+    grid-area: location;
+    color: var(--muted);
+    font-size: .9rem;
+    font-style: normal;
+}
+.place-card button { grid-area: action; align-self: end; }
+.place-card button:focus-visible, .place-dialog button:focus-visible { outline-color: var(--navy); }
+
+.place-dialog {
+    width: min(calc(100% - 2rem), 31rem);
+    padding: 1.25rem;
+    border: 1px solid var(--border);
+    border-radius: .7rem;
+    background: var(--white);
+    color: var(--text);
+}
+.place-dialog::backdrop { background: rgb(22 52 81 / 75%); }
+.place-dialog > * + * { margin-top: .85rem; }
+
+@media (min-width: 641px) {
+    .discover-intro { grid-template-columns: minmax(0, 1fr) auto; }
+    .place-card {
+        grid-template-areas:
+            "title title"
+            "photo summary"
+            "photo location"
+            "action action";
+        grid-template-columns: minmax(0, .75fr) minmax(0, 1fr);
+        grid-template-rows: auto auto 1fr auto;
+        align-content: stretch;
+    }
+    .place-card figure { width: 100%; max-width: 300px; }
+}
+
+@media (min-width: 1025px) {
+    .discover-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .place-card {
+        grid-template-areas:
+            "title title"
+            "photo summary"
+            "photo location"
+            "photo action";
+    }
+    .place-card button { justify-self: start; }
+}
+
+@media (min-width: 641px) and (hover: hover) and (pointer: fine) {
+    .place-card img:hover { filter: saturate(1.2) contrast(1.08); }
+}
