@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Study around your schedule | Study Window</title>
+    <meta name="description" content="Find a study method that fits the time you have and plan a focused session between classes, shifts, or other commitments.">
+    <meta name="author" content="OpenAI">
+    <meta property="og:title" content="Study around your schedule | Study Window">
+    <meta property="og:description" content="Find a study method that fits the time you have and plan a focused session between classes, shifts, or other commitments.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="images/social.png">
+    <meta property="og:image:alt" content="Study Window, a study session planner">
+    <link rel="icon" type="image/png" href="images/favicon.png">
+    <link rel="stylesheet" href="styles/study-window.css">
+    <script type="module" src="scripts/site.mjs"></script>
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+        <div class="frame header-row">
+            <a class="brand" href="index.html"><img src="images/favicon.png" width="36" height="36" alt="">Study<span>Window</span></a>
+            <button class="menu-toggle" type="button" aria-controls="main-nav" aria-expanded="false" hidden>
+                <span class="menu-icon" aria-hidden="true">☰</span> Menu
+            </button>
+            <nav id="main-nav" aria-label="Main">
+                <ul>
+                <li><a href="index.html" aria-current="page">Home</a></li>
+                <li><a href="methods.html">Study methods</a></li>
+                <li><a href="planner.html">Session planner</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main id="main">
+        <section class="hero">
+            <div class="frame hero-grid">
+                <div class="hero-copy">
+                    <p class="eyebrow">Study planning</p>
+                    <h1>Make time<br>to <em>study.</em></h1>
+                    <p>Pick a study method for the time you have, then decide exactly what you’ll work on.</p>
+                    <a class="button button-accent" href="methods.html">Explore study methods <span aria-hidden="true">↗</span></a>
+                </div>
+                <div class="session-preview">
+                    <p class="eyebrow">Example session</p>
+                    <p class="session-time">25 <span>minutes</span></p>
+                    <ul>
+                        <li><span>00–05</span> Recall what you know</li>
+                        <li><span>05–20</span> Practice one skill</li>
+                        <li><span>20–25</span> Check and correct</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+        <section class="frame section">
+            <h2>Build a session that fits</h2>
+            <div class="home-grid">
+                <article class="panel">
+                    <h3>Choose a method</h3>
+                    <p>Browse 18 short exercises for recalling material, practicing a skill, or organizing your notes.</p>
+                    <a href="methods.html">Browse the study library</a>
+                </article>
+                <article class="panel">
+                    <h3>Set your goal</h3>
+                    <p>Choose a date and time, set the length of your session, and write down one goal.</p>
+                    <a href="planner.html">Open the session planner</a>
+                </article>
+            </div>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="frame footer-row">
+            <p><strong>Study Window</strong><br>WDD 231 reference project</p>
+            <a href="../index.html">Course homepage</a>
+            <a id="project-video" hidden>Project video</a>
+        </div>
+    </footer>
+</body>
+</html>

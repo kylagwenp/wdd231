@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Your study plan | Study Window</title>
+    <meta name="description" content="Review the subject, study method, schedule, and goal from your Study Window planner submission.">
+    <meta name="author" content="OpenAI">
+    <meta property="og:title" content="Your study plan | Study Window">
+    <meta property="og:description" content="Review the subject, study method, schedule, and goal from your Study Window planner submission.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="images/social.png">
+    <meta property="og:image:alt" content="Study Window, a study session planner">
+    <link rel="icon" type="image/png" href="images/favicon.png">
+    <link rel="stylesheet" href="styles/study-window.css">
+    <script type="module" src="scripts/site.mjs"></script>
+    <script type="module" src="scripts/confirmation.mjs"></script>
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+        <div class="frame header-row">
+            <a class="brand" href="index.html"><img src="images/favicon.png" width="36" height="36" alt="">Study<span>Window</span></a>
+            <button class="menu-toggle" type="button" aria-controls="main-nav" aria-expanded="false" hidden>
+                <span class="menu-icon" aria-hidden="true">☰</span> Menu
+            </button>
+            <nav id="main-nav" aria-label="Main">
+                <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="methods.html">Study methods</a></li>
+                <li><a href="planner.html" aria-current="location">Session planner</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main id="main">
+        <div class="page-banner">
+            <div class="frame">
+                <p class="eyebrow">Session planner</p>
+                <h1>Your study plan</h1>
+            </div>
+        </div>
+        <div class="frame section planner-grid">
+            <section class="panel" aria-labelledby="plan-title">
+                <h2 id="plan-title">Session details</h2>
+                <p id="plan-status" role="status">Reading your plan…</p>
+                <noscript><p>Enable JavaScript to display your submitted details.</p></noscript>
+                <dl id="plan-details" class="plan-details" hidden>
+                    <div><dt>Subject</dt><dd data-field="subject"></dd></div>
+                    <div><dt>Study method</dt><dd data-field="method"></dd></div>
+                    <div><dt>Date</dt><dd data-field="date"></dd></div>
+                    <div><dt>Start time</dt><dd data-field="start"></dd></div>
+                    <div><dt>Duration</dt><dd data-field="duration"></dd></div>
+                    <div class="full"><dt>Goal</dt><dd data-field="goal"></dd></div>
+                </dl>
+            </section>
+            <aside class="panel tips">
+                <h2>Next steps</h2>
+                <p>Put the session on your calendar and gather what you’ll need before it starts.</p>
+                <a id="planner-link" href="planner.html">Back to planner</a>
+            </aside>
+        </div>
+    </main>
+    <footer class="site-footer">
+        <div class="frame footer-row">
+            <p><strong>Study Window</strong><br>WDD 231 reference project</p>
+            <a href="../index.html">Course homepage</a>
+            <a id="project-video" hidden>Project video</a>
+        </div>
+    </footer>
+</body>
+</html>

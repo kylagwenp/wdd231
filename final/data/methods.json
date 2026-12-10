@@ -1,0 +1,200 @@
+[
+    {
+        "title": "Blank-page recall",
+        "category": "Recall",
+        "minutes": 10,
+        "summary": "Write what you remember before reopening your notes.",
+        "steps": [
+            "Pick one topic and set your notes aside.",
+            "Write as many accurate details as you can remember.",
+            "Compare with your notes and mark anything you missed."
+        ]
+    },
+    {
+        "title": "Flashcard sprint",
+        "category": "Recall",
+        "minutes": 10,
+        "summary": "Answer a small set of cards aloud and revisit the hardest ones.",
+        "steps": [
+            "Choose ten cards and shuffle them.",
+            "Say each answer before you flip the card.",
+            "Set missed cards aside and try them again at the end."
+        ]
+    },
+    {
+        "title": "One-minute teach-back",
+        "category": "Recall",
+        "minutes": 5,
+        "summary": "Explain one concept as if you’re teaching a beginner.",
+        "steps": [
+            "Choose one concept from your latest lesson.",
+            "Explain it aloud using plain words and one example.",
+            "Look up anything you struggled to explain."
+        ]
+    },
+    {
+        "title": "Question from memory",
+        "category": "Recall",
+        "minutes": 15,
+        "summary": "Turn the headings in your notes into questions and answer them.",
+        "steps": [
+            "Write one question for each of three section headings.",
+            "Close your notes and answer the questions.",
+            "Check your responses and rewrite one weak answer."
+        ]
+    },
+    {
+        "title": "Recall ladder",
+        "category": "Recall",
+        "minutes": 15,
+        "summary": "Move from a definition to an example and an exception.",
+        "steps": [
+            "Define a term from memory.",
+            "Give an example and a case where the term does not apply.",
+            "Check all three answers against your course notes."
+        ]
+    },
+    {
+        "title": "Yesterday’s three points",
+        "category": "Recall",
+        "minutes": 5,
+        "summary": "Recall three useful details from your last session before starting.",
+        "steps": [
+            "Write yesterday’s topic at the top of a page.",
+            "List three things you remember without looking.",
+            "Pick one uncertain detail to verify before moving on."
+        ]
+    },
+    {
+        "title": "Three-problem set",
+        "category": "Practice",
+        "minutes": 25,
+        "summary": "Solve three focused problems and compare the approaches you used.",
+        "steps": [
+            "Pick three problems that target the same skill.",
+            "Solve each problem and write a line explaining your approach.",
+            "Compare your answers and mark one mistake to review."
+        ]
+    },
+    {
+        "title": "Worked example replay",
+        "category": "Practice",
+        "minutes": 15,
+        "summary": "Reproduce an example without watching the original steps.",
+        "steps": [
+            "Read a completed example once.",
+            "Hide the solution and recreate the steps.",
+            "Compare your work with the original and note where it differed."
+        ]
+    },
+    {
+        "title": "Debug a small example",
+        "category": "Practice",
+        "minutes": 20,
+        "summary": "Trace a short piece of code or reasoning and fix one error.",
+        "steps": [
+            "Choose a small example with an unexpected result.",
+            "Write what you expected, then trace the actual result.",
+            "Change one thing and test whether the result matches your prediction."
+        ]
+    },
+    {
+        "title": "One skill, two contexts",
+        "category": "Practice",
+        "minutes": 25,
+        "summary": "Apply the same idea in two different situations.",
+        "steps": [
+            "Choose a skill and list two settings where it could apply.",
+            "Work through one example for each setting.",
+            "Explain what stayed the same across both examples."
+        ]
+    },
+    {
+        "title": "Mistake retry",
+        "category": "Practice",
+        "minutes": 10,
+        "summary": "Redo an exercise you missed and isolate the step that caused trouble.",
+        "steps": [
+            "Pick one exercise you previously answered incorrectly.",
+            "Try it again without reading your old solution.",
+            "Write down the exact step you’ll handle differently next time."
+        ]
+    },
+    {
+        "title": "Timed mini quiz",
+        "category": "Practice",
+        "minutes": 15,
+        "summary": "Use a short time limit to find topics that need another pass.",
+        "steps": [
+            "Choose five review questions and set a ten-minute timer.",
+            "Answer what you can without using notes.",
+            "Spend the final five minutes checking answers and marking one review topic."
+        ]
+    },
+    {
+        "title": "One-page outline",
+        "category": "Organize",
+        "minutes": 20,
+        "summary": "Condense a lesson into a single page of headings and examples.",
+        "steps": [
+            "Identify the main idea and two or three supporting topics.",
+            "Write a short example under each heading.",
+            "Remove details that do not help you explain the main idea."
+        ]
+    },
+    {
+        "title": "Concept map",
+        "category": "Organize",
+        "minutes": 20,
+        "summary": "Draw connections between a handful of related ideas.",
+        "steps": [
+            "Write the main topic in the center of a sheet.",
+            "Add four related ideas and connect them with labeled arrows.",
+            "Check one relationship against your notes."
+        ]
+    },
+    {
+        "title": "Compare two ideas",
+        "category": "Organize",
+        "minutes": 15,
+        "summary": "Make a compact comparison of two terms you tend to mix up.",
+        "steps": [
+            "Choose two similar terms and write one column for each.",
+            "Add a definition, an example, and a distinguishing feature.",
+            "Write a short scenario where only one term applies."
+        ]
+    },
+    {
+        "title": "Question parking lot",
+        "category": "Organize",
+        "minutes": 5,
+        "summary": "Gather questions you need to answer without interrupting your focus.",
+        "steps": [
+            "Write every question that is competing for your attention.",
+            "Mark the one that blocks your current assignment.",
+            "Set a time to answer it and leave the others for later."
+        ]
+    },
+    {
+        "title": "Tidy your notes",
+        "category": "Organize",
+        "minutes": 15,
+        "summary": "File, label, and cross-reference one session’s notes.",
+        "steps": [
+            "Gather the notes and links for one lesson.",
+            "Give them consistent names and put them in one folder.",
+            "Add a short index with links to anything you’ll need again."
+        ]
+    },
+    {
+        "title": "Plan your next review",
+        "category": "Organize",
+        "minutes": 10,
+        "summary": "Turn scattered follow-up tasks into one clear review appointment.",
+        "steps": [
+            "List the topics you still need to review.",
+            "Pick one that matters for your next assignment.",
+            "Choose a day and make its first task specific."
+        ]
+    }
+]

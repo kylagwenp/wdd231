@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Study methods | Study Window</title>
+    <meta name="description" content="Browse 18 practical study methods and filter by recall, practice, or organization. Open a method for instructions and add it to your plan.">
+    <meta name="author" content="OpenAI">
+    <meta property="og:title" content="Study methods | Study Window">
+    <meta property="og:description" content="Browse 18 practical study methods and filter by recall, practice, or organization. Open a method for instructions and add it to your plan.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="images/social.png">
+    <meta property="og:image:alt" content="Study Window, a study session planner">
+    <link rel="icon" type="image/png" href="images/favicon.png">
+    <link rel="stylesheet" href="styles/study-window.css">
+    <script type="module" src="scripts/site.mjs"></script>
+    <script type="module" src="scripts/methods.mjs"></script>
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+        <div class="frame header-row">
+            <a class="brand" href="index.html"><img src="images/favicon.png" width="36" height="36" alt="">Study<span>Window</span></a>
+            <button class="menu-toggle" type="button" aria-controls="main-nav" aria-expanded="false" hidden>
+                <span class="menu-icon" aria-hidden="true">☰</span> Menu
+            </button>
+            <nav id="main-nav" aria-label="Main">
+                <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="methods.html" aria-current="page">Study methods</a></li>
+                <li><a href="planner.html">Session planner</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main id="main">
+        <div class="page-banner">
+            <div class="frame">
+                <p class="eyebrow">Study library</p>
+                <h1>Study methods</h1>
+                <p>Choose an exercise that matches what you want to accomplish.</p>
+            </div>
+        </div>
+        <section class="frame section" aria-labelledby="library-title">
+            <div class="library-toolbar">
+                <h2 id="library-title">Browse exercises</h2>
+                <div class="filter">
+                    <label for="category">Category</label>
+                    <select id="category">
+                        <option value="all">All methods</option>
+                        <option value="Recall">Recall</option>
+                        <option value="Practice">Practice</option>
+                        <option value="Organize">Organize</option>
+                    </select>
+                </div>
+            </div>
+            <p id="method-status" class="muted" role="status">Loading methods…</p>
+            <noscript><p>Enable JavaScript to browse the study methods.</p></noscript>
+            <ul id="method-list" class="method-grid"></ul>
+        </section>
+        <dialog id="method-dialog" aria-labelledby="method-title">
+            <form method="dialog" class="dialog-controls">
+                <button type="submit" autofocus class="button button-outline">Close</button>
+            </form>
+            <p class="eyebrow" id="method-category"></p>
+            <h2 id="method-title">Study method</h2>
+            <p id="method-summary"></p>
+            <h3>How to try it</h3>
+            <ol id="method-steps"></ol>
+            <a class="button" id="plan-with-method" href="planner.html">Use in planner</a>
+        </dialog>
+    </main>
+    <footer class="site-footer">
+        <div class="frame footer-row">
+            <p><strong>Study Window</strong><br>WDD 231 reference project</p>
+            <a href="../index.html">Course homepage</a>
+            <a id="project-video" hidden>Project video</a>
+        </div>
+    </footer>
+</body>
+</html>
